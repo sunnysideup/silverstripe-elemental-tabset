@@ -2,6 +2,7 @@
 
 namespace Dynamic\Elements\Tabset\Element;
 
+use SilverStripe\Forms\FieldList;
 use DNADesign\ElementalList\Model\ElementList;
 use SilverStripe\ORM\FieldType\DBField;
 
@@ -46,7 +47,7 @@ class TabElement extends ElementList
     private static $inline_editable = false;
 
     /**
-     * @return \SilverStripe\Forms\FieldList
+     * @return FieldList
      */
     public function getCMSFields()
     {
@@ -95,7 +96,7 @@ class TabElement extends ElementList
      */
     public function getType() : string
     {
-        return _t(__CLASS__ . '.BlockType', 'Tab');
+        return _t(self::class . '.BlockType', 'Tab');
     }
 
     /**
