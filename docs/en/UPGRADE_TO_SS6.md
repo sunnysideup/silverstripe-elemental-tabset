@@ -25,8 +25,8 @@ The version constraints in `composer.json` are now strict:
 
 ## Versioning
 
-**🚨 CRITICAL REVIEW REQUIRED: `extra.branch-alias.dev-master` is still `2.0.x-dev`. Dropping SS4/5 support is a major-version change, so the alias was not updated. Decide on the release version and update the alias before tagging.**
+`extra.branch-alias.dev-master` is now `3.0.x-dev`, because dropping SS4/5 support is a major-version change. Tag the release as `3.0.0`.
 
 ## Verification status
 
-**🚨 CRITICAL REVIEW REQUIRED: `docs/en/FINAL_REVIEW.md` states that no SS6 incompatibilities were found, but no source, template, config or test files were changed in this upgrade. This claim is unverified. Manually test the module on Silverstripe CMS 6, including `src/`, templates, YAML config and the `Tabset` element in the CMS and on the frontend, before releasing.**
+**🚨 CRITICAL REVIEW REQUIRED: No source, template, config or test files were changed in this upgrade, so SS6 compatibility is unverified. Manually test the module on Silverstripe CMS 6, including `src/`, templates, YAML config and the `Tabset` element in the CMS and on the frontend, before releasing.**
